@@ -1,0 +1,22 @@
+[project]
+name = "acp"
+version = "0.1.0"
+description = "ACP with LangGraph MCP adapters"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.2.0",
+    "langchain-core>=0.2.0",
+    "langchain-openai>=0.1.0",
+    "acp-sdk>=0.1.0",
+    "openai>=1.0.0",
+    "langchain-mcp-adapters>=0.1.9",
+    "mcp>=1.9.1",
+    "nest-asyncio>=1.5.0",
+    "colorama>=0.4.0",
+    "python-dotenv>=0.19.0",
+    "smolagents[litellm]",
+    "fastacp",
+]
+
+[tool.uv]
+dev-dependencies = []
